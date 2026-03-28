@@ -1,2 +1,6 @@
 adding some random things just to check wheather a file is added using git or not
 # adding 1st check point
+
+adding fie to revoke it after sometime
+
+i forget to add git message to try again
