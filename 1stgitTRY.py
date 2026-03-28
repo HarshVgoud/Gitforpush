@@ -8,3 +8,9 @@ if __name__ == "__main__":
 # try to add commit message before trying to add stages 
 
 # commit ho gaya hai
+
+
+# adding and staging on git has done easily by interface given
+
+#  git reset --hard HEAD~1 
+# ( use to rollback )
